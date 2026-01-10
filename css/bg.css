@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.bgcolor {
+  /* background-color: brown; */
+  color: rgb(10, 10, 10);
+}
+.bgimage {
+  background-image: url(bg1.avif);
+  height: 100vh;
+  background-repeat: repeat;
+  /* background-position: ; */
+  background-size: cover;
+}
